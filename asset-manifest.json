@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/dz9-sticker-pak/static/css/main.f855e6bc.css",
+    "main.js": "/dz9-sticker-pak/static/js/main.37ac232c.js",
+    "index.html": "/dz9-sticker-pak/index.html",
+    "main.f855e6bc.css.map": "/dz9-sticker-pak/static/css/main.f855e6bc.css.map",
+    "main.37ac232c.js.map": "/dz9-sticker-pak/static/js/main.37ac232c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.37ac232c.js"
+  ]
+}
